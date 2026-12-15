@@ -1,12 +1,11 @@
-import { Mail, MapPin } from "lucide-react";
-import { InstagramIcon, WhatsAppIcon } from "@/components/shared/icons";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { InstagramIcon } from "@/components/shared/icons";
 import { QuoteForm } from "@/components/forms/quote-form";
 import { Reveal } from "@/components/shared/reveal";
 import { siteConfig } from "@/config/site";
-import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 const rows = [
-  { icon: WhatsAppIcon, label: "WhatsApp", value: siteConfig.whatsapp.display, href: buildWhatsAppUrl(), external: true },
+  { icon: Phone, label: "Telefone / WhatsApp", value: siteConfig.whatsapp.display, href: undefined, external: false },
   { icon: InstagramIcon, label: "Instagram", value: `@${siteConfig.instagram.handle}`, href: siteConfig.instagram.url, external: true },
   { icon: Mail, label: "E-mail", value: siteConfig.email, href: `mailto:${siteConfig.email}`, external: false },
   { icon: MapPin, label: "Região de atendimento", value: siteConfig.location.serviceArea, href: undefined, external: false },

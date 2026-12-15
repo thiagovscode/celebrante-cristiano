@@ -4,7 +4,6 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { ExternalLink } from "lucide-react";
-import { WhatsAppIcon } from "@/components/shared/icons";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ceremonyTypes, quoteSchema, type QuoteFormValues } from "@/lib/validations";
@@ -99,8 +98,8 @@ export function QuoteForm() {
         {errors.consent && <p id="consent-error" role="alert" className="mt-1.5 text-sm text-red-800">{errors.consent.message}</p>}
       </div>
 
-      <Button type="submit" variant="wa" size="lg" className="w-full">
-        <WhatsAppIcon /> Enviar pelo WhatsApp
+      <Button type="submit" size="lg" className="w-full">
+        Enviar solicitação
       </Button>
 
       {waUrl && (

@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { Photo } from "@/components/shared/photo";
 import { Reveal } from "@/components/shared/reveal";
-import { WhatsAppLink } from "@/components/shared/whatsapp-link";
+import { Button } from "@/components/ui/button";
 import type { Service } from "@/types";
 
 type Item = Service & { resolvedImage: string | null };
@@ -70,12 +70,18 @@ export function ServicesGrid({ items }: { items: Item[] }) {
                 {selected.note && (
                   <p className="mt-6 border-l-2 border-champagne bg-sand/60 px-4 py-3 text-sm text-graphite-soft">{selected.note}</p>
                 )}
-                <WhatsAppLink
-                  className="mt-8 w-full sm:w-auto"
-                  size="lg"
-                  label="Conversar sobre este serviço"
-                  message={`Olá, Cristiano! Conheci seu site e gostaria de saber mais sobre: ${selected.title}.`}
-                />
+                <Button asChild size="lg" className="mt-8 w-full sm:w-auto">
+                  <a
+                    href="#contato"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      setSelected(null);
+                      setTimeout(() => document.getElementById("contato")?.scrollIntoView({ behavior: "smooth" }), 200);
+                    }}
+                  >
+                    Solicitar orçamento
+                  </a>
+                </Button>
               </div>
             </>
           )}
