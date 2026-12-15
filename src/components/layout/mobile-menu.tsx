@@ -5,7 +5,6 @@ import * as DialogPrimitive from "@radix-ui/react-dialog";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { Navigation } from "@/components/layout/navigation";
-import { WhatsAppLink } from "@/components/shared/whatsapp-link";
 import { SocialLinks } from "@/components/shared/social-links";
 import { siteConfig } from "@/config/site";
 
@@ -45,7 +44,6 @@ export function MobileMenu({ light, active }: { light: boolean; active: string |
                   <Navigation orientation="vertical" active={active} onNavigate={() => setOpen(false)} />
                 </nav>
                 <div className="space-y-6">
-                  <WhatsAppLink size="lg" className="w-full" label="Fale pelo WhatsApp" />
                   <SocialLinks className="justify-center text-olive-deep" />
                 </div>
               </motion.div>

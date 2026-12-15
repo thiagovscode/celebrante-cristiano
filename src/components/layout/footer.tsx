@@ -2,7 +2,6 @@ import Link from "next/link";
 import { footerServices, navigation } from "@/data/navigation";
 import { siteConfig } from "@/config/site";
 import { SocialLinks } from "@/components/shared/social-links";
-import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -35,7 +34,6 @@ export function Footer() {
         <div>
           <h3 className="mb-5 font-sans text-xs font-medium uppercase tracking-[0.25em] text-champagne-soft">Contato</h3>
           <ul className="space-y-3">
-            <li><a className={col} href={buildWhatsAppUrl()} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
             <li><a className={col} href={siteConfig.instagram.url} target="_blank" rel="noopener noreferrer me">Instagram</a></li>
             <li><Link className={col} href="/politica-de-privacidade">Política de privacidade</Link></li>
           </ul>

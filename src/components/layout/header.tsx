@@ -5,7 +5,6 @@ import { useScrolled } from "@/hooks/use-scrolled";
 import { useActiveSection } from "@/hooks/use-active-section";
 import { Navigation } from "@/components/layout/navigation";
 import { MobileMenu } from "@/components/layout/mobile-menu";
-import { WhatsAppLink } from "@/components/shared/whatsapp-link";
 import { navigation } from "@/data/navigation";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
@@ -38,7 +37,6 @@ export function Header({ solid = false }: { solid?: boolean }) {
         </nav>
 
         <div className="flex items-center gap-2">
-          <WhatsAppLink size="sm" className="hidden sm:inline-flex" label="WhatsApp" />
           <MobileMenu light={light} active={active} />
         </div>
       </div>
