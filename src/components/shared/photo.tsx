@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ImageIcon } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, withBase } from "@/lib/utils";
 
 type Props = {
   /** Resultado de resolveImage(); null exibe placeholder. */
@@ -32,7 +32,7 @@ export function Photo({ src, alt, sizes, priority, className, imgClassName, labe
   }
   return (
     <Image
-      src={src}
+      src={withBase(src)}
       alt={alt}
       fill
       sizes={sizes}

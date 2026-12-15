@@ -14,7 +14,7 @@ const serif = Cormorant_Garamond({
 });
 const sans = Jost({ subsets: ["latin"], weight: ["300", "400", "500"], variable: "--font-jost", display: "swap" });
 
-const ogImage = "/images/hero/hero.jpg";
+const ogImage = `${siteConfig.url}/images/hero/hero.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -34,14 +34,14 @@ export const metadata: Metadata = {
     `celebrante de casamento ${siteConfig.location.city}`,
   ],
   authors: [{ name: siteConfig.name }],
-  alternates: { canonical: "/" },
+  alternates: { canonical: `${siteConfig.url}/` },
   openGraph: {
     type: "website",
     locale: siteConfig.locale,
     siteName: `${siteConfig.name} — ${siteConfig.title}`,
     title: "Cada história de amor merece uma celebração especial",
     description: "Celebrante Cristão e Juiz de Paz. Cerimônias marcadas pela fé, pelo amor e pela emoção.",
-    url: "/",
+    url: `${siteConfig.url}/`,
     images: [{ url: ogImage, width: 1920, height: 1080, alt: "Cerimônia de casamento ao ar livre" }],
   },
   twitter: {

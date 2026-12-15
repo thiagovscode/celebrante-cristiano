@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "motion/react";
 import { navigation } from "@/data/navigation";
 import { cn } from "@/lib/utils";
@@ -18,7 +19,7 @@ export function Navigation({ active, onNavigate, orientation = "horizontal", ton
         const isActive = active === item.href.slice(1);
         return (
           <li key={item.href} className="relative">
-            <a
+            <Link
               href={`/${item.href}`}
               onClick={onNavigate}
               aria-current={isActive ? "location" : undefined}
@@ -37,7 +38,7 @@ export function Navigation({ active, onNavigate, orientation = "horizontal", ton
                   transition={{ type: "spring", stiffness: 400, damping: 34 }}
                 />
               )}
-            </a>
+            </Link>
           </li>
         );
       })}

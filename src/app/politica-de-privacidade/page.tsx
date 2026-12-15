@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "Política de Privacidade",
   description: "Como tratamos seus dados pessoais, em conformidade com a LGPD (Lei nº 13.709/2018).",
-  alternates: { canonical: "/politica-de-privacidade" },
+  alternates: { canonical: `${siteConfig.url}/politica-de-privacidade/` },
 };
 
 export default function PrivacyPage() {

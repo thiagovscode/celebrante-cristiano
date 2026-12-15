@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Reveal } from "@/components/shared/reveal";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { testimonials } from "@/data/testimonials";
+import { withBase } from "@/lib/utils";
 
 export function Testimonials() {
   return (
@@ -28,7 +29,7 @@ export function Testimonials() {
                   <blockquote className="mt-5 flex-1 font-serif text-2xl italic leading-snug text-graphite">{t.text}</blockquote>
                   <figcaption className="mt-8 flex items-center gap-4 border-t border-graphite/10 pt-6">
                     {t.photo ? (
-                      <Image src={t.photo} alt="" width={48} height={48} className="size-12 rounded-full object-cover" />
+                      <Image src={withBase(t.photo)} alt="" width={48} height={48} className="size-12 rounded-full object-cover" />
                     ) : (
                       <span aria-hidden className="grid size-12 place-items-center rounded-full bg-sand font-serif text-champagne">
                         N&amp;N

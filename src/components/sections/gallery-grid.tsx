@@ -5,7 +5,7 @@ import { ChevronLeft, ChevronRight, Play } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { Photo } from "@/components/shared/photo";
 import { Reveal } from "@/components/shared/reveal";
-import { cn } from "@/lib/utils";
+import { cn, withBase } from "@/lib/utils";
 import type { GalleryItem } from "@/types";
 
 type Item = GalleryItem & { resolvedSrc: string | null };
@@ -84,7 +84,7 @@ export function GalleryGrid({ items }: { items: Item[] }) {
             <>
               <div className="relative min-h-0 flex-1 overflow-hidden rounded-lg">
                 {current.video ? (
-                  <video key={current.video} src={current.video} controls playsInline className="size-full object-contain" />
+                  <video key={current.video} src={withBase(current.video)} controls playsInline className="size-full object-contain" />
                 ) : (
                   <Photo src={current.resolvedSrc} alt={current.alt} sizes="100vw" imgClassName="object-contain" />
                 )}

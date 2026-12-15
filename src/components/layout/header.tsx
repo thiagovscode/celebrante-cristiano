@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useScrolled } from "@/hooks/use-scrolled";
 import { useActiveSection } from "@/hooks/use-active-section";
 import { Navigation } from "@/components/layout/navigation";
@@ -23,14 +24,14 @@ export function Header({ solid = false }: { solid?: boolean }) {
       )}
     >
       <div className="container-x flex h-[4.5rem] items-center justify-between lg:h-20">
-        <a href="/" aria-label={`${siteConfig.name} — ${siteConfig.title}, início`} className="leading-none">
+        <Link href="/" aria-label={`${siteConfig.name} — ${siteConfig.title}, início`} className="leading-none">
           <span className={cn("block font-serif text-[1.75rem] tracking-tight transition-colors duration-500", light ? "text-ivory" : "text-olive-deep")}>
             {siteConfig.name}
           </span>
           <span className={cn("mt-1 block text-[0.6rem] uppercase tracking-[0.3em] transition-colors duration-500", light ? "text-ivory/70" : "text-champagne")}>
             Celebrante · Juiz de Paz
           </span>
-        </a>
+        </Link>
 
         <nav aria-label="Navegação principal" className="hidden lg:block">
           <Navigation active={active} tone={light ? "light" : "dark"} />

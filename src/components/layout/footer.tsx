@@ -20,7 +20,7 @@ export function Footer() {
           <h3 className="mb-5 font-sans text-xs font-medium uppercase tracking-[0.25em] text-champagne-soft">Navegação</h3>
           <ul className="space-y-3">
             {navigation.map((n) => (
-              <li key={n.href}><a className={col} href={`/${n.href}`}>{n.label}</a></li>
+              <li key={n.href}><Link className={col} href={`/${n.href}`}>{n.label}</Link></li>
             ))}
           </ul>
         </nav>
@@ -28,7 +28,7 @@ export function Footer() {
           <h3 className="mb-5 font-sans text-xs font-medium uppercase tracking-[0.25em] text-champagne-soft">Serviços</h3>
           <ul className="space-y-3">
             {footerServices.map((n) => (
-              <li key={n.label}><a className={col} href={`/${n.href}`}>{n.label}</a></li>
+              <li key={n.label}><Link className={col} href={`/${n.href}`}>{n.label}</Link></li>
             ))}
           </ul>
         </nav>
