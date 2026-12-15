@@ -1,7 +1,6 @@
 import { z } from "zod";
 
 export const ceremonyTypes = [
-  "Casamento Cristão",
   "Casamento Civil",
   "Casamento Civil em Diligência",
   "Renovação de Votos",

@@ -10,7 +10,6 @@ export const navigation: NavItem[] = [
 ];
 
 export const footerServices: NavItem[] = [
-  { label: "Casamento Cristão", href: "#servicos" },
   { label: "Casamento Civil", href: "#servicos" },
   { label: "Civil em Diligência", href: "#servicos" },
   { label: "Renovação de Votos", href: "#servicos" },

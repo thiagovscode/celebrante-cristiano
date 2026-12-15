@@ -5,10 +5,10 @@
  */
 export const siteConfig = {
   name: "Cristiano",
-  role: "Celebrante Cristão | Juiz de Paz",
-  title: "Celebrante Cristão e Juiz de Paz",
+  role: "Celebrante | Juiz de Paz",
+  title: "Celebrante e Juiz de Paz",
   description:
-    "Cristiano, celebrante cristão e Juiz de Paz: casamento cristão, casamento civil, casamento civil em diligência (fora do cartório), renovação de votos e cerimônias personalizadas.",
+    "Cristiano, celebrante e Juiz de Paz: casamento civil, casamento civil em diligência (fora do cartório), renovação de votos e cerimônias personalizadas.",
   // URL final do site publicado (sem barra no final)
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.seudominio.com.br",
   locale: "pt_BR",

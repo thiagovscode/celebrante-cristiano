@@ -29,7 +29,7 @@ Defina também `NEXT_PUBLIC_SITE_URL` (ex.: `https://www.seudominio.com.br`) no 
 
 Coloque os arquivos nos caminhos indicados em `src/data/*` (dentro de `public/images/`). Se um arquivo não existir, um placeholder elegante é exibido automaticamente; assim que o arquivo for adicionado, ele aparece. O `next/image` converte para AVIF/WebP.
 
-Arquivos esperados: `hero/hero.jpg`, `about/about.jpg`, `services/{cristao,civil,diligencia,renovacao,personalizada}.jpg`, `gallery/{aliancas,buque,corredor}.jpg`.
+Arquivos esperados: `hero/hero.jpg`, `about/about.jpg`, `services/{civil,diligencia,renovacao,personalizada}.jpg`, `gallery/{aliancas,buque,corredor}.jpg`.
 Para vídeos na galeria, coloque o mp4 em `public/videos/` e use `video` em `gallery.ts`.
 
 ## Publicar na Vercel

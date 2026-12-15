@@ -16,7 +16,7 @@ export function Hero() {
         <Reveal y={16} className="mb-7 flex items-center gap-4">
           <span aria-hidden className="h-px w-10 bg-champagne-soft" />
           <p className="text-[0.7rem] font-medium uppercase tracking-[0.32em] text-champagne-soft">
-            Celebrante Cristão <span aria-hidden>|</span> <span className="sr-only">e </span>Juiz de Paz
+            Celebrante <span aria-hidden>|</span> <span className="sr-only">e </span>Juiz de Paz
           </p>
         </Reveal>
         <Reveal delay={0.1}>
@@ -26,7 +26,7 @@ export function Hero() {
         </Reveal>
         <Reveal delay={0.25}>
           <p className="mt-8 max-w-xl text-lg text-ivory/85 sm:text-xl">
-            Celebrante Cristão e Juiz de Paz. Transformando momentos únicos em cerimônias marcadas pela fé, pelo amor e pela emoção.
+            Celebrante e Juiz de Paz. Transformando momentos únicos em cerimônias marcadas pelo amor e pela emoção.
           </p>
         </Reveal>
         <Reveal delay={0.4} className="mt-10 flex flex-col gap-3 sm:flex-row sm:gap-4">

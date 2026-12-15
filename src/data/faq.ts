@@ -26,14 +26,14 @@ export const faq: FaqItem[] = [
       "É o casamento civil realizado fora do cartório, em local combinado, como chácara, espaço de eventos ou residência. Segue os procedimentos e autorizações exigidos pelo cartório responsável, que também informa prazos e custos.",
   },
   {
-    question: "É possível realizar uma cerimônia cristã personalizada?",
+    question: "É possível realizar uma cerimônia personalizada?",
     answer:
-      "Sim. Conversamos sobre a história, as preferências e os valores do casal para construir textos, leituras e momentos significativos, com princípios cristãos.",
+      "Sim. Conversamos sobre a história, as preferências e os valores do casal para construir textos, leituras e momentos significativos.",
   },
   {
     question: "O celebrante pode realizar cerimônias fora de igrejas?",
     answer:
-      "Sim. A cerimônia cristã pode acontecer em jardins, chácaras, praias, salões, residências ou outros locais escolhidos pelo casal. Para o ato civil, valem as regras do cartório sobre celebração fora de suas dependências.",
+      "Sim. A cerimônia pode acontecer em jardins, chácaras, praias, salões, residências ou outros locais escolhidos pelo casal. Para o ato civil, valem as regras do cartório sobre celebração fora de suas dependências.",
   },
   {
     question: "Como funciona a contratação?",

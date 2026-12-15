@@ -13,7 +13,7 @@ export function Footer() {
         <div>
           <p className="font-serif text-4xl">{siteConfig.name}</p>
           <p className="mt-2 text-[0.68rem] uppercase tracking-[0.3em] text-champagne-soft">{siteConfig.role}</p>
-          <p className="mt-6 max-w-xs text-ivory/70">Cerimônias marcadas pela fé, pelo amor e pela emoção.</p>
+          <p className="mt-6 max-w-xs text-ivory/70">Cerimônias marcadas pelo amor e pela emoção.</p>
           <SocialLinks className="mt-8 text-ivory" />
         </div>
         <nav aria-label="Rodapé: navegação">

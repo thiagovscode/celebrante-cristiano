@@ -2,19 +2,6 @@ import type { Service } from "@/types";
 
 export const services: Service[] = [
   {
-    id: "cristao",
-    title: "Casamento Cristão",
-    summary:
-      "Cerimônias conduzidas com princípios cristãos, mensagens bíblicas, palavras de fé e valorização do compromisso matrimonial.",
-    image: "/images/services/cristao.jpg",
-    imageAlt: "Altar rústico com livro aberto e flores brancas",
-    details: [
-      "Uma cerimônia em que a fé é o fio condutor: leituras e mensagens bíblicas escolhidas com o casal, palavras de bênção, oração (se desejado) e a valorização do compromisso assumido diante de Deus, da família e dos amigos.",
-      "O roteiro é conversado antes do grande dia, para que cada momento faça sentido para vocês, com delicadeza e sem excessos.",
-    ],
-    note: "A cerimônia cristã, por si só, não substitui o casamento civil. Converse sobre as opções de ato civil.",
-  },
-  {
     id: "civil",
     title: "Casamento Civil",
     summary:

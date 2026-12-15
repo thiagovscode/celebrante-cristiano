@@ -23,7 +23,7 @@ export default function PrivacyPage() {
           <section>
             <h2>1. Quem somos</h2>
             <p>
-              Este site pertence a {siteConfig.name}, celebrante cristão e Juiz de Paz. Contato: {siteConfig.email}.
+              Este site pertence a {siteConfig.name}, celebrante e Juiz de Paz. Contato: {siteConfig.email}.
             </p>
           </section>
           <section>

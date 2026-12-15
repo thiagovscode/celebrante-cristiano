@@ -16,16 +16,16 @@ export function ServicesGrid({ items }: { items: Item[] }) {
 
   return (
     <>
-      <ul className="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-6">
+      <ul className="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-2">
         {items.map((s, i) => {
           // Composição editorial assimétrica: 3 + 2 (larga) em desktop
-          const span = i < 3 ? "lg:col-span-2" : "lg:col-span-3";
-          const offset = i === 1 ? "lg:translate-y-12" : "";
+          const span = "";
+          const offset = i % 2 === 1 ? "lg:translate-y-14" : "";
           return (
             <li key={s.id} className={`${span} ${offset}`}>
-              <Reveal delay={(i % 3) * 0.1}>
+              <Reveal delay={(i % 2) * 0.1}>
                 <motion.article whileHover={{ y: -6 }} transition={{ type: "spring", stiffness: 260, damping: 24 }} className="group">
-                  <div className={`relative overflow-hidden rounded-md bg-sand ${i < 3 ? "aspect-[4/5]" : "aspect-[16/10]"}`}>
+                  <div className={`relative overflow-hidden rounded-md bg-sand aspect-[4/3] lg:aspect-[16/11]`}>
                     <div className="absolute inset-0 transition-transform duration-[1200ms] ease-soft group-hover:scale-105">
                       <Photo src={s.resolvedImage} alt={s.imageAlt} sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" />
                     </div>

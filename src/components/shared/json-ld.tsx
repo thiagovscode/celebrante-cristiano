@@ -18,7 +18,7 @@ export function JsonLd() {
         sameAs: [siteConfig.instagram.url],
         areaServed: siteConfig.location.serviceArea,
         address: { "@type": "PostalAddress", addressLocality: siteConfig.location.city, addressRegion: siteConfig.location.region, addressCountry: "BR" },
-        serviceType: ["Celebrante de casamento", "Casamento cristão", "Casamento civil", "Casamento civil em diligência", "Renovação de votos"],
+        serviceType: ["Celebrante de casamento", "Casamento civil", "Casamento civil em diligência", "Renovação de votos"],
       },
       {
         "@type": "FAQPage",
