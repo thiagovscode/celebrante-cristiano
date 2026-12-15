@@ -1,12 +1,11 @@
-import { CalendarHeart, ClipboardList, MessageCircle, type LucideIcon } from "lucide-react";
-import { WhatsAppIcon } from "@/components/shared/icons";
+import { CalendarHeart, ClipboardList, MessageCircle, Smartphone, type LucideIcon } from "lucide-react";
 import { Reveal } from "@/components/shared/reveal";
 import { SectionHeading } from "@/components/shared/section-heading";
 
-type Step = { title: string; text: string; icon: LucideIcon | typeof WhatsAppIcon };
+type Step = { title: string; text: string; icon: LucideIcon };
 
 const steps: Step[] = [
-  { title: "Primeiro contato", text: "O casal entra em contato pelo WhatsApp.", icon: WhatsAppIcon },
+  { title: "Primeiro contato", text: "O casal entra em contato pelo WhatsApp.", icon: Smartphone },
   { title: "Conversa inicial", text: "Entendimento das expectativas e necessidades.", icon: MessageCircle },
   { title: "Planejamento", text: "Definição dos detalhes da cerimônia.", icon: ClipboardList },
   { title: "Grande dia", text: "Realização da celebração.", icon: CalendarHeart },

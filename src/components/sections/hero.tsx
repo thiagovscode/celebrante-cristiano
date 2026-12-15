@@ -1,7 +1,6 @@
 import { ArrowDown } from "lucide-react";
 import { HeroMedia } from "@/components/sections/hero-media";
 import { Reveal } from "@/components/shared/reveal";
-import { WhatsAppLink } from "@/components/shared/whatsapp-link";
 import { Button } from "@/components/ui/button";
 import { resolveImage } from "@/lib/images";
 
@@ -33,7 +32,9 @@ export function Hero() {
           <Button asChild variant="light" size="lg">
             <a href="#servicos">Conheça os serviços</a>
           </Button>
-          <WhatsAppLink size="lg" label="Converse pelo WhatsApp" />
+          <Button asChild variant="ghostLight" size="lg">
+            <a href="#contato">Solicitar orçamento</a>
+          </Button>
         </Reveal>
       </div>
       <a
