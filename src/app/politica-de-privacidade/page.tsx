@@ -37,8 +37,10 @@ export default function PrivacyPage() {
             <p>Responder ao seu pedido de orçamento e conversar sobre a cerimônia, com base no seu consentimento e na execução de procedimentos preliminares a um contrato (LGPD, art. 7º).</p>
           </section>
           <section>
-            <h2>4. WhatsApp e serviços de terceiros</h2>
-            <p>Ao enviar a mensagem, os dados passam a ser tratados pelo WhatsApp, conforme os termos e a política de privacidade da plataforma. Este site também carrega fontes tipográficas do Google Fonts.</p>
+            <h2>4. Cookies e serviços de terceiros</h2>
+            <p>
+              Este site <strong>não utiliza cookies de rastreamento, publicidade ou analytics</strong>. Ao clicar em links externos (como WhatsApp ou Instagram) ou enviar uma mensagem pelo formulário, você é direcionado à respectiva plataforma, onde os dados passam a ser tratados conforme os termos e políticas de privacidade dela.
+            </p>
           </section>
           <section>
             <h2>5. Compartilhamento e retenção</h2>
