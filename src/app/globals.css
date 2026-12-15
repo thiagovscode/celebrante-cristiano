@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #f8f5ef;
+  --color-sand: #ede5d6;
+  --color-sand-deep: #d8cbb2;
+  --color-champagne: #b8985a;
+  --color-champagne-soft: #d9c79e;
+  --color-olive: #4b5441;
+  --color-olive-deep: #2d3426;
+  --color-graphite: #2a2a28;
+  --color-graphite-soft: #5b5b56;
+  --color-wa: #1f8a52;
+  --color-wa-deep: #17703f;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-jost), "Jost", system-ui, sans-serif;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-ivory);
+    color: var(--color-graphite);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-champagne-soft); color: var(--color-olive-deep); }
+  :focus-visible {
+    outline: 2px solid var(--color-champagne);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-[0.72rem] font-medium uppercase tracking-[0.28em] text-champagne;
+  }
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+  .section-y {
+    @apply py-24 sm:py-32 lg:py-40;
+  }
+  .editable {
+    @apply rounded-sm border border-dashed border-champagne/60 bg-champagne/10 px-1.5 py-0.5 text-graphite-soft;
+  }
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(rgba(0,0,0,0.035) 1px, transparent 1px);
+    background-size: 3px 3px;
+    opacity: 0.5;
+  }
+}
+
+@keyframes acc-down { from { height: 0; opacity: 0 } to { height: var(--radix-accordion-content-height); opacity: 1 } }
+@keyframes acc-up { from { height: var(--radix-accordion-content-height); opacity: 1 } to { height: 0; opacity: 0 } }
+@keyframes fade-in { from { opacity: 0 } to { opacity: 1 } }
+@utility animate-in { animation: fade-in 0.4s var(--ease-soft) }
